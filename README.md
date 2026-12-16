@@ -288,7 +288,7 @@ Hotel-Booking-Data-Engineering-Microsoft-Fabric/
 
 Detailed project documentation, including the data model, data processing workflow, and implementation details, is available in:
 
-`documentation/Project_Documentation.word`
+`documentation/Project_Documentation.docx`
 
 ## Dataset
 
